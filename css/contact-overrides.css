@@ -1,0 +1,108 @@
+
+    footer {
+      flex-wrap: wrap
+    }
+
+    footer .madeby {
+      flex: 0 0 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      grid-gap: .8rem;
+      gap: .8rem;
+      margin-top: 1.2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #ffffff22;
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--mid)
+    }
+
+    footer .madeby img {
+      height: 44px;
+      width: auto;
+      border-radius: 8px;
+      display: block
+    }
+  
+    /* compatibility for older TV browsers */
+    html.nfg .eyebrow>*+* {
+      margin-left: .6rem
+    }
+
+    html.nfg button>*+* {
+      margin-left: .7rem
+    }
+
+    html.nfg footer>*:not(:last-child) {
+      margin-right: 1rem
+    }
+
+    html.nfg .mapx-head>*:not(:last-child) {
+      margin-right: 1rem
+    }
+
+    html.nfg .mapx-head h3>*+* {
+      margin-left: .6rem
+    }
+
+    html.nfg .mapx-tabs>*:not(:last-child) {
+      margin-right: .3rem
+    }
+
+    html.nfg .mapx-foot>*:not(:last-child) {
+      margin-right: 1.2rem
+    }
+
+    html.nfg footer .madeby>*+* {
+      margin-left: .8rem
+    }
+
+    html.nofv a:focus,
+    html.nofv button:focus,
+    html.nofv input:focus,
+    html.nofv select:focus,
+    html.nofv textarea:focus,
+    html.nofv summary:focus {
+      outline: 3px solid #F2A900;
+      outline-offset: 3px
+    }
+
+    html.nfg footer>span>img {
+      margin-right: 1rem
+    }
+  
+    /* two-finger map hint (mobile) */
+    .mapx-hint {
+      display: none !important;
+      opacity: 0;
+      animation: none !important;
+      top: 50%;
+      bottom: auto;
+      transform: translate(-50%, -50%);
+      font-size: .95rem;
+      padding: .7rem 1.2rem;
+      white-space: normal;
+      text-align: center;
+      max-width: 80%
+    }
+
+    .mapx-hint.show {
+      display: block !important;
+      opacity: 1;
+      animation: none !important
+    }
+
+    .mapx-view.touchhint::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background: rgba(22, 21, 17, .55);
+      z-index: 450;
+      pointer-events: none
+    }
+  

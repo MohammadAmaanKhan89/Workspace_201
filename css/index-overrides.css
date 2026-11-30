@@ -1,0 +1,241 @@
+
+    .hero .bg img {
+      object-position: 50% 38% !important
+    }
+
+    footer {
+      flex-wrap: wrap
+    }
+
+    footer .madeby {
+      flex: 0 0 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      grid-gap: .8rem;
+      gap: .8rem;
+      margin-top: 1.2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #ffffff22;
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--mid)
+    }
+
+    footer .madeby img {
+      height: 44px;
+      width: auto;
+      border-radius: 8px;
+      display: block
+    }
+
+    @media(min-width:801px) {
+      .stats {
+        grid-template-columns: repeat(3, 1fr)
+      }
+    }
+
+    .view .cap:empty {
+      display: none
+    }
+
+    .loc.dark {
+      padding-bottom: 0
+    }
+
+    footer {
+      padding-bottom: 1rem
+    }
+
+    footer .madeby {
+      padding-bottom: .2rem
+    }
+  
+    /* compatibility for older TV browsers */
+    html.nfg nav div>*+* {
+      margin-left: 1.6rem
+    }
+
+    html.nfg .hero .row>*:not(:last-child) {
+      margin-right: 2rem
+    }
+
+    html.nfg .btn>*+* {
+      margin-left: .8rem
+    }
+
+    html.nfg .total>*+* {
+      margin-left: 1rem
+    }
+
+    html.nfg .fl li>*:not(:last-child) {
+      margin-right: 1rem
+    }
+
+    html.nfg .eyebrow>*+* {
+      margin-left: .6rem
+    }
+
+    html.nfg .hero .actions>*:not(:last-child) {
+      margin-right: .8rem
+    }
+
+    html.nfg .hero .chips>*:not(:last-child) {
+      margin-right: .5rem
+    }
+
+    html.nfg .pl article>*+* {
+      margin-top: 2rem
+    }
+
+    html.nfg .pl li>*+* {
+      margin-left: .7rem
+    }
+
+    html.nfg .pl .go>*+* {
+      margin-left: .7rem
+    }
+
+    html.nfg .intro .g .txt>*+* {
+      margin-top: 2rem
+    }
+
+    html.nfg .intro .pts li>*+* {
+      margin-left: .8rem
+    }
+
+    @media(max-width:800px) {
+      html.nfg .hero .row>*:not(:last-child) {
+        margin-right: 1.2rem
+      }
+
+      html.nfg footer>*+* {
+        margin-top: .6rem
+      }
+    }
+
+    @media(max-width:480px) {
+      html.nfg .total>*:not(:last-child) {
+        margin-right: .6rem
+      }
+    }
+
+    @media(max-width:1000px) {
+      html.nfg nav div>*+* {
+        margin-left: 1.1rem
+      }
+    }
+
+    html.nfg footer .fl-left>*:not(:last-child) {
+      margin-right: 1rem
+    }
+
+    html.nfg .loc .actions>*:not(:last-child) {
+      margin-right: .7rem
+    }
+
+    html.nfg .mapx-head>*:not(:last-child) {
+      margin-right: 1rem
+    }
+
+    html.nfg .mapx-head h3>*+* {
+      margin-left: .6rem
+    }
+
+    html.nfg .mapx-tabs>*:not(:last-child) {
+      margin-right: .3rem
+    }
+
+    html.nfg .mapx-foot>*:not(:last-child) {
+      margin-right: 1.2rem
+    }
+
+    html.nfg footer .madeby>*+* {
+      margin-left: .8rem
+    }
+
+    @supports not (aspect-ratio:1/1) {
+      .view::before {
+        content: "";
+        display: block;
+        padding-top: 133.333%
+      }
+
+      .intro .pic {
+        height: 0;
+        padding-top: 80%;
+        position: relative
+      }
+
+      .intro .pic img {
+        position: absolute;
+        left: 0;
+        top: 0
+      }
+
+      .float {
+        width: 280px;
+        height: 350px
+      }
+    }
+
+    @media(max-width:1000px) {
+      @supports not (aspect-ratio:1/1) {
+        .view::before {
+          padding-top: 75%
+        }
+      }
+    }
+
+    @media(max-width:800px) {
+      @supports not (aspect-ratio:1/1) {
+        .intro .g .pic {
+          padding-top: 75%
+        }
+      }
+    }
+
+    html.nofv a:focus,
+    html.nofv button:focus,
+    html.nofv input:focus,
+    html.nofv select:focus,
+    html.nofv textarea:focus,
+    html.nofv summary:focus {
+      outline: 3px solid #F2A900;
+      outline-offset: 3px
+    }
+  
+    /* two-finger map hint (mobile) */
+    .mapx-hint {
+      display: none !important;
+      opacity: 0;
+      animation: none !important;
+      top: 50%;
+      bottom: auto;
+      transform: translate(-50%, -50%);
+      font-size: .95rem;
+      padding: .7rem 1.2rem;
+      white-space: normal;
+      text-align: center;
+      max-width: 80%
+    }
+
+    .mapx-hint.show {
+      display: block !important;
+      opacity: 1;
+      animation: none !important
+    }
+
+    .mapx-view.touchhint::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background: rgba(22, 21, 17, .55);
+      z-index: 450;
+      pointer-events: none
+    }
+  
